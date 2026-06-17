@@ -10,6 +10,8 @@ everywhere and still get conflicting targets. Encompass fixes that by having a
 every number from it. Each tab is just a view of the same derived plan, so nothing
 can drift out of sync.
 
+---> Try it out here: https://encompass-fitness.netlify.app/ <---
+
 ## Core idea
 
 ```
