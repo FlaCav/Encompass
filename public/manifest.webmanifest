@@ -1,0 +1,10 @@
+{
+  "name": "Encompass",
+  "short_name": "Encompass",
+  "description": "One weight-loss app with a single source of truth.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": []
+}

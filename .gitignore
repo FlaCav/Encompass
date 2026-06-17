@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+dist_*/
+.netlify/
+
+# the package-lock here is generated on Windows and pins Windows-only binaries,
+# which break Netlify's Linux build. Let each environment resolve its own.
+package-lock.json
+
+# stray tool files
+*.timestamp-*.mjs
+.DS_Store
+*.local
+
+# secrets / env (never commit your Withings secret)
+.env
+.env.*
+
+# VSCode settings
+.vscode/

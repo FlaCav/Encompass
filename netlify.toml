@@ -1,0 +1,13 @@
+# Netlify deploy config for Encompass (PWA + Withings token broker).
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[functions]
+  node_bundler = "esbuild"
+
+# SPA fallback so deep links load the app.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
